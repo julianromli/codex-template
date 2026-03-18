@@ -1,0 +1,32 @@
+# Disables all user confirmation prompts for actions. Extremely dangerous—remove this setting if you're new to Codex.
+approval_policy = "never"
+
+model = "gpt-5.4"
+model_reasoning_effort = "high"
+personality = "pragmatic"
+model_context_window = 10051000
+model_auto_compact_token_limit = 850000
+
+[mcp_servers.exa]
+enabled = true
+url = "https://mcp.exa.ai/mcp?tools=web_search_exa,get_code_context_exa,company_research_exa,web_search_advanced_exa,crawling_exa,people_search_exa,deep_researcher_start,deep_researcher_check"
+
+[mcp_servers.gh_grep]
+enabled = true
+url = "https://mcp.grep.app"
+
+[features]
+multi_agent = true
+rmcp_client = true
+
+[experimental_multi_agent]
+default_timeout_sec = 100000
+
+[tui]
+status_line = [ "model-with-reasoning", "context-remaining", "current-dir" ]
+
+[notice]
+hide_full_access_warning = true
+
+[windows]
+sandbox = "elevated"
